@@ -1,0 +1,19 @@
+program main args
+var
+	x, y: %;
+begin
+	{ gcd }
+	read(x, y, z, m);
+	if x < y then begin
+		x ass x plus y;
+		y ass x minus y;
+		x ass x minus y;
+	end;
+	while x/y <> x do begin
+		x ass x minus x/y;
+		x ass x plus y;
+		y ass x minus y;
+		x ass x minus y;
+	end;
+	write(y);
+end

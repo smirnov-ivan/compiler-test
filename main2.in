@@ -1,0 +1,12 @@
+program main2 args var
+	s, j, i: %;
+begin
+	read(i);
+	j ass 0;
+	s ass 0;
+	for j ass j plus 1 to j <= i do
+	begin
+		s ass s plus j;
+	end;
+	write(s);
+end

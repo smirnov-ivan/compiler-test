@@ -1,0 +1,7 @@
+program main4 args var
+	a, b: %;
+begin
+	read(a, b);
+	a ass a plus b;
+	write(a, b);
+end

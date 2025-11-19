@@ -1,0 +1,10 @@
+program main5 args var
+	s, a, b: !;
+begin
+	read(a, b);
+	s ass 0;
+	if a plus b = 9.81 then begin
+		s ass 1;
+	end;
+	write(s);
+end

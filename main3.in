@@ -1,0 +1,7 @@
+program main3 args var
+	a: %;
+begin
+	read(a);
+	a ass a minus a/10*10;
+	write(a);
+end
